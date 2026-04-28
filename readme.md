@@ -50,6 +50,8 @@ docker-compose up -d
 
 Pronto! O ambiente estará disponível nos endereços abaixo.
 
+OBS: O banco já é criado automaticamente com o docker-compose, migration e seeders existem no projeto e são executados no entrypoint da api.
+
 ## URLs de Acesso
 
 | Serviço  | URL                          |
@@ -140,7 +142,7 @@ ENGINE=InnoDB;
 ## Critérios de Avaliação
 
 - Organização e clareza do código
-- Boas práticas de REST e MVC
+- Boas práticas de REST e Arquitetura
 - Validação de dados (entrada e saída)
 - Tratamento de erros e respostas adequadas (status HTTP)
 - Integração funcional entre frontend e backend

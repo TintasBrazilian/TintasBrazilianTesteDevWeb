@@ -258,7 +258,7 @@ ENGINE=InnoDB;</code></pre>
     <h2>Critérios de Avaliação</h2>
     <ul>
         <li>Organização e clareza do código</li>
-        <li>Boas práticas de REST e MVC</li>
+        <li>Boas práticas de REST e Arquitetura</li>
         <li>Validação de dados (entrada e saída)</li>
         <li>Tratamento de erros e respostas adequadas (status HTTP)</li>
         <li>Integração funcional entre frontend e backend</li>
