@@ -7,6 +7,7 @@ use Illuminate\Contracts\Auth\Authenticatable as AuthenticatableContract;
 use Illuminate\Auth\Authenticatable;
 use Tymon\JWTAuth\Contracts\JWTSubject;
 use App\Models\DatabaseMySql;
+use App\Exceptions\RecursoNaoEncontradoException;
 
 class UserApi extends Model implements AuthenticatableContract, JWTSubject
 {
@@ -45,6 +46,10 @@ class UserApi extends Model implements AuthenticatableContract, JWTSubject
         ";
 
         $usuario = $db->selectOne($query);
+
+        if(empty($usuario)) {
+            throw new RecursoNaoEncontradoException('Usuario não encontrado');
+        }
 
         if (!password_verify($senha, $usuario['password'])) {
             return null;
